@@ -58,4 +58,5 @@ If the versions are changed to the new snapshot version you can deploy it with m
 
 This is it. Now we can develop on the new snapshot version. 
 
-You are right, this can be automated with a shell-script. You are welcome to provide one with a pull request :-)
+
+P.S.:You are right, this can be automated with a shell-script. You are welcome to provide one with a pull request :-)
